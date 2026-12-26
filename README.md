@@ -4,7 +4,7 @@ Private GitLab CE + CI/CD runner, reachable only through a WireGuard VPN. No pub
 
 Architecture: see [ARCHITECTURE.md](ARCHITECTURE.md).
 
-📝 Read the full write-up: [I Built a Private GitLab Server From Scratch: My Self-Hosting Journey](https://dasabhijeet.com/i-built-a-private-gitlab-server-from-scratch-my-self-hosting-journey/)
+📝 Read the full write-up: [I Built a Private GitLab Server From Scratch: My Self-Hosting Journey](https://dasabhijeet.substack.com/p/self-hosting-gitlab-behind-wireguard)
 
 ## Stack
 Ubuntu Server 24.04 (x2) · WireGuard · GitLab CE (Omnibus) · GitLab Runner (Docker executor) · UFW · gitleaks
